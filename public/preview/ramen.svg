@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <defs>
+    <radialGradient id="broth" cx="45%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#e8b04a"/>
+      <stop offset="1" stop-color="#b8741c"/>
+    </radialGradient>
+    <clipPath id="in"><circle cx="300" cy="205" r="128"/></clipPath>
+  </defs>
+  <rect width="640" height="400" fill="#c79f78"/>
+  <g stroke="#b78d66" stroke-width="2">
+    <path d="M0 96h640M0 198h640M0 302h640"/>
+    <path d="M150 0v96M430 96v102M90 198v104M520 302v98M300 302v98" stroke-width="1.5"/>
+  </g>
+  <ellipse cx="312" cy="222" rx="170" ry="166" fill="#00000026"/>
+  <circle cx="300" cy="205" r="160" fill="#1c1c20"/>
+  <circle cx="300" cy="205" r="146" fill="#2c2c33"/>
+  <circle cx="300" cy="205" r="128" fill="url(#broth)"/>
+  <g clip-path="url(#in)">
+    <g fill="none" stroke="#f6e2a4" stroke-width="7" stroke-linecap="round">
+      <path d="M190 250c30-40 60 30 95-10s55 25 90-15 40 20 60-5"/>
+      <path d="M185 275c35-35 65 25 100-10s60 30 95-10 35 15 55 0"/>
+      <path d="M200 300c30-30 60 25 95-8s55 25 90-12 30 12 45 2"/>
+      <path d="M215 228c28-32 52 22 84-8s48 20 80-14"/>
+      <path d="M230 322c26-22 50 18 80-6s46 18 74-8"/>
+    </g>
+    <g fill="none" stroke="#e9cf86" stroke-width="3" stroke-linecap="round" opacity=".7">
+      <path d="M192 262c32-38 62 28 97-10s57 27 92-13 38 18 58-3"/>
+      <path d="M205 312c30-28 58 22 92-8s52 22 86-10"/>
+    </g>
+    <rect x="352" y="60" width="92" height="120" rx="4" fill="#17352a" transform="rotate(14 398 120)"/>
+    <rect x="364" y="72" width="68" height="96" rx="2" fill="#1f4435" transform="rotate(14 398 120)"/>
+  </g>
+  <g>
+    <circle cx="238" cy="150" r="44" fill="#c58d6f"/>
+    <path d="M238 150m-30 0a30 30 0 1 0 60 0a22 22 0 1 0-44 0a13 13 0 1 0 26 0" fill="none" stroke="#a96d52" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="238" cy="150" r="44" fill="none" stroke="#e7c7ae" stroke-width="5"/>
+  </g>
+  <g>
+    <ellipse cx="330" cy="150" rx="36" ry="44" fill="#fff7e8" transform="rotate(-18 330 150)"/>
+    <circle cx="332" cy="153" r="20" fill="#f3a02b"/>
+    <circle cx="326" cy="147" r="6" fill="#f8c35e"/>
+  </g>
+  <g>
+    <circle cx="384" cy="262" r="30" fill="#fffaf2"/>
+    <path d="M384 262m-16 0a16 16 0 1 0 32 0a11 11 0 1 0-22 0a6 6 0 1 0 12 0" fill="none" stroke="#ee7f9a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M384 232l6 5 7-3 3 7 8 1-1 8 6 5-5 6 3 7-7 4-1 8-8 0-5 6-7-4-7 4-5-6-8 0-1-8-7-4 3-7-5-6 6-5-1-8 8-1 3-7 7 3z" fill="none" stroke="#fffaf2" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <g fill="none" stroke="#6fb04c" stroke-width="5">
+    <circle cx="270" cy="230" r="8"/><circle cx="300" cy="212" r="7"/><circle cx="286" cy="262" r="7"/>
+    <circle cx="322" cy="238" r="8"/><circle cx="252" cy="268" r="6"/><circle cx="340" cy="296" r="7"/><circle cx="310" cy="282" r="6"/>
+  </g>
+  <!-- Chopstick rest first, then the chopsticks and their shadow on top of it. -->
+  <g stroke-linecap="round">
+    <rect x="538" y="266" width="96" height="30" rx="15" fill="#00000024" transform="rotate(-15 582 277)"/>
+    <rect x="534" y="262" width="96" height="30" rx="15" fill="#f4efe6" transform="rotate(-15 582 277)"/>
+    <rect x="544" y="268" width="76" height="8" rx="4" fill="#ffffff" opacity=".7" transform="rotate(-15 582 277)"/>
+    <path d="M517 76 595 358M545 68 617 352" stroke="#00000030" stroke-width="9"/>
+    <path d="M512 70 590 352" stroke="#5a3a24" stroke-width="9"/>
+    <path d="M540 62 612 346" stroke="#6b4630" stroke-width="9"/>
+  </g>
+  <g>
+    <circle cx="66" cy="70" r="46" fill="#00000022" transform="translate(6 8)"/>
+    <circle cx="66" cy="70" r="46" fill="#e9f1f2"/>
+    <circle cx="66" cy="70" r="36" fill="#cfe3e6"/>
+    <circle cx="54" cy="60" r="9" fill="#ffffff" opacity=".7"/>
+  </g>
+</svg>
