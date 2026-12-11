@@ -3,7 +3,7 @@ import type { Lang } from "@/lib/content";
 // The policy describes what the app actually does. When the app's data
 // handling changes (a server, analytics, sync, sign-in), update all three
 // languages and EFFECTIVE_DATE together.
-export const EFFECTIVE_DATE = "2026-12-09";
+export const EFFECTIVE_DATE = "2026-12-11";
 
 export interface PolicySection {
   heading: string;
@@ -32,7 +32,7 @@ export const policy: Record<Lang, Policy> = {
     },
     title: "Privacy Policy",
     effectiveLabel: "Effective",
-    effectiveDate: "December 9, 2026",
+    effectiveDate: "December 11, 2026",
     intro: [
       "Spools is an iPhone app made by euca that saves Threads posts to your device. This policy explains what happens to your information when you use the app and this website.",
       "The short version: Spools doesn't collect personal data.",
@@ -106,7 +106,7 @@ export const policy: Record<Lang, Policy> = {
     },
     title: "개인정보 처리방침",
     effectiveLabel: "시행일",
-    effectiveDate: "2026년 12월 9일",
+    effectiveDate: "2026년 12월 11일",
     intro: [
       "Spools는 euca가 만든 iPhone 앱으로, Threads 게시물을 기기에 저장합니다. 이 방침은 앱과 이 웹사이트를 이용할 때 정보가 어떻게 다뤄지는지 설명합니다.",
       "요약하면, Spools는 개인정보를 수집하지 않습니다.",
@@ -180,7 +180,7 @@ export const policy: Record<Lang, Policy> = {
     },
     title: "プライバシーポリシー",
     effectiveLabel: "施行日",
-    effectiveDate: "2026年12月9日",
+    effectiveDate: "2026年12月11日",
     intro: [
       "Spoolsはeucaが開発したiPhoneアプリで、Threadsの投稿をデバイスに保存します。このポリシーでは、アプリとこのウェブサイトを利用する際に情報がどのように扱われるかを説明します。",
       "要約すると、Spoolsは個人情報を収集しません。",
