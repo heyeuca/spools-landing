@@ -1,14 +1,9 @@
+import JsonLd from "@/components/JsonLd";
 import Mark from "@/components/Mark";
 import PhoneMock from "@/components/PhoneMock";
 import SiteFooter from "@/components/SiteFooter";
 import SiteNav from "@/components/SiteNav";
-import {
-  APP_STORE_URL,
-  content,
-  pathFor,
-  SITE_URL,
-  type Lang,
-} from "@/lib/content";
+import { APP_STORE_URL, content, pathFor, type Lang } from "@/lib/content";
 
 function StoreAction({ lang }: { lang: Lang }) {
   const t = content[lang].hero;
@@ -24,27 +19,11 @@ function StoreAction({ lang }: { lang: Lang }) {
 
 export default function Landing({ lang }: { lang: Lang }) {
   const t = content[lang];
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    name: "Spools",
-    headline: t.hero.title.replace(/​/g, ""),
-    description: t.meta.description,
-    url: `${SITE_URL}${pathFor(lang)}`,
-    inLanguage: lang,
-    applicationCategory: "UtilitiesApplication",
-    operatingSystem: "iOS 26",
-    installUrl: APP_STORE_URL || undefined,
-    image: `${SITE_URL}/opengraph-image.png`,
-  };
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <SiteNav lang={lang} />
+      <JsonLd lang={lang} />
+      <SiteNav lang={lang} page="home" />
 
       <main>
         <section className="hero">
@@ -67,7 +46,7 @@ export default function Landing({ lang }: { lang: Lang }) {
           <PhoneMock phone={t.phone} />
         </section>
 
-        <section className="features">
+        <section id="features" className="features">
           <h2 className="section-heading">{t.features.heading}</h2>
           <div className="features-grid">
             {t.features.items.map((f) => (
@@ -79,12 +58,12 @@ export default function Landing({ lang }: { lang: Lang }) {
           </div>
         </section>
 
-        <section className="statement">
+        <section id="pricing" className="statement">
           <h2>{t.pricing.heading}</h2>
           <p>{t.pricing.body}</p>
         </section>
 
-        <section className="statement">
+        <section id="privacy" className="statement">
           <h2>{t.privacy.heading}</h2>
           <ul>
             {t.privacy.items.map((item) => (
@@ -94,6 +73,22 @@ export default function Landing({ lang }: { lang: Lang }) {
           <p className="statement-link">
             <a href={pathFor(lang, "privacy")}>{t.privacy.link}</a>
           </p>
+        </section>
+
+        <section id="faq" className="faq">
+          <h2 className="section-heading">{t.faq.heading}</h2>
+          {/* Native <details>: closed by default, no client JS, and the
+              answers stay in the static HTML for crawlers and find-in-page. */}
+          <div className="faq-list">
+            {t.faq.items.map((item) => (
+              <details id={item.id} className="faq-item" key={item.id}>
+                <summary>
+                  <h3>{item.q}</h3>
+                </summary>
+                <p>{item.a}</p>
+              </details>
+            ))}
+          </div>
         </section>
 
         <section className="outro">

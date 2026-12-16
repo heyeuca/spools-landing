@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "sh scripts/build.sh"
+    "build": "sh scripts/build.sh",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/landing.test.mjs"
   },
   "dependencies": {
     "next": "^15.5.0",

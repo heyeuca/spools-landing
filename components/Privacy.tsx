@@ -7,7 +7,7 @@ export default function Privacy({ lang }: { lang: Lang }) {
   const p = policy[lang];
   return (
     <>
-      <SiteNav lang={lang} />
+      <SiteNav lang={lang} page="privacy" />
       <main className="policy">
         <h1>{p.title}</h1>
         <p className="policy-date">

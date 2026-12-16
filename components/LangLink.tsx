@@ -8,18 +8,27 @@ import type { Lang } from "@/lib/content";
 export default function LangLink({
   href,
   hreflang,
+  className,
+  ariaLabel,
+  title,
   children,
 }: {
   href: string;
   hreflang: Lang;
+  className?: string;
+  ariaLabel?: string;
+  title?: string;
   children: React.ReactNode;
 }) {
   return (
     <a
+      className={className}
       href={href}
       hrefLang={hreflang}
       lang={hreflang}
       rel="alternate"
+      aria-label={ariaLabel}
+      title={title}
       onClick={() => {
         try {
           localStorage.setItem("spools-lang", hreflang);
