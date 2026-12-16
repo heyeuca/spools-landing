@@ -1,9 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import Mark from "@/components/Mark";
-import { content } from "@/lib/content";
+import { content, SITE_URL } from "@/lib/content";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Spools — Page not found",
   robots: { index: false },
 };

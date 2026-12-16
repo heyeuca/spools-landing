@@ -10,6 +10,8 @@ Built with Next.js (App Router, static export). No webfonts, no cookies, no anal
 | --- | --- |
 | `/`, `/ko/`, `/ja/` | Landing (English, Korean, Japanese) |
 | `/privacy/`, `/ko/privacy/`, `/ja/privacy/` | Privacy policy |
+| `/llms.txt` | Plain-Markdown summary for answer engines |
+| `/sitemap.xml`, `/robots.txt` | Crawler index and directives |
 
 The app links to `https://spools.euca.co/privacy/`. The English pages redirect to the visitor's browser language before paint ([components/Shell.tsx](components/Shell.tsx)); a language picked by hand is remembered and wins.
 
@@ -23,13 +25,14 @@ npm install
 npm run dev
 ```
 
-## Build
+## Build and verification
 
 ```bash
-npm run build
+npm run typecheck
+npm test
 ```
 
-Outputs a fully static site to `out/` (`output: "export"`), deployable to any static host. The build script refuses to run while this project's dev server is up, because `next build` and `next dev` share `.next/`.
+`npm run build` outputs a fully static site to `out/` (`output: "export"`), deployable to any static host. The build script refuses to run while this project's dev server is up, because `next build` and `next dev` share `.next/`. `npm test` builds `out/` and verifies routes, metadata, canonical/hreflang, JSON-LD, FAQ anchors, redirect hash preservation, positioning guardrails, and `llms.txt`.
 
 ## Notes
 
@@ -46,4 +49,4 @@ The policy says the app collects nothing, keeps saved posts on the device, and t
 
 ## Images
 
-`app/icon.png`, `app/apple-icon.png`, `public/app-icon.png` and `app/opengraph-image.png` come from the app icon. `public/mark.png` is the mark alone as an alpha mask, so it takes the text color.
+`app/icon.png`, `app/apple-icon.png`, `public/app-icon.png` and `public/opengraph-image.png` come from the app icon. `public/mark.png` is the mark alone as an alpha mask, so it takes the text color.
